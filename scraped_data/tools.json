@@ -1,5 +1,12 @@
 [
   {
+    "name": "Synthetix31",
+    "description": "Automated discovery: This AI tool helps with video tasks efficiently.",
+    "category": "Video",
+    "url": "https://example.com/synthetix31",
+    "date_added": "2026-12-19"
+  },
+  {
     "name": "PixelMinds90",
     "description": "Automated discovery: This AI tool helps with design tasks efficiently.",
     "category": "Design",
@@ -341,12 +348,5 @@
     "category": "Code",
     "url": "https://example.com/synthetix9",
     "date_added": "2026-10-29"
-  },
-  {
-    "name": "PixelMinds13",
-    "description": "Automated discovery: This AI tool helps with writing tasks efficiently.",
-    "category": "Writing",
-    "url": "https://example.com/pixelminds13",
-    "date_added": "2026-10-28"
   }
 ]
