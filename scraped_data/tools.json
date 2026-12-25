@@ -1,5 +1,12 @@
 [
   {
+    "name": "NovaFlow63",
+    "description": "Automated discovery: This AI tool helps with video tasks efficiently.",
+    "category": "Video",
+    "url": "https://example.com/novaflow63",
+    "date_added": "2026-12-25"
+  },
+  {
     "name": "CopyGenius87",
     "description": "Automated discovery: This AI tool helps with productivity tasks efficiently.",
     "category": "Productivity",
@@ -341,12 +348,5 @@
     "category": "Productivity",
     "url": "https://example.com/brainwave50",
     "date_added": "2026-11-04"
-  },
-  {
-    "name": "CopyGenius55",
-    "description": "Automated discovery: This AI tool helps with video tasks efficiently.",
-    "category": "Video",
-    "url": "https://example.com/copygenius55",
-    "date_added": "2026-11-03"
   }
 ]
